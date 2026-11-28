@@ -139,3 +139,7 @@ If a query materially overlaps more than one route, the Atlas should expose the 
 AMBIGUOUS ROUTE ≠ PERMISSION TO PICK THE BROADEST OWNER
 OVERLAP ≠ SHARED OWNERSHIP
 ```
+
+## Cross-project capability research
+
+For research questions that span several domains, see the [Cognitive capability and cross-project donor map](COGNITIVE_CAPABILITY_DONOR_MAP.md). Its first worked route concerns recognition and acquired significance. This is supplementary research navigation, not a new domain owner, implementation requirement, runtime route or permission to act.
