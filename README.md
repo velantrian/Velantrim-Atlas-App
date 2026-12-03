@@ -8,7 +8,7 @@
 >
 > **Status:** Versioned, bounded navigation contract (`v0.1`), plus an application UI. It is **not** an authority over Canon, production readiness or project decisions.
 >
-> **Continue:** [Routing contract](#versioned-atlas-contract) · [Domain map](#core-routing-correction-in-v01) · [Source policy](#source-policy)
+> **Continue:** [Routing contract](#versioned-atlas-contract) · [Domain map](#core-routing-correction-in-v01) · [Source policy](#source-policy) · [📓 Activity journal](JOURNAL.md)
 
 Velantrim Atlas is the navigation surface for the Velantrim ecosystem.
 
