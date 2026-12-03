@@ -28,6 +28,22 @@ The [Intent Continuity Mechanism Map v1.1 in Drive](https://docs.google.com/docu
 
 When writing or answering, label statements as **USER-STATED**, **DERIVED ORIENTATION**, **RESEARCH CANDIDATE**, **OWNER DECISION**, or **OBSERVED IMPLEMENTATION** as appropriate. Never present an inference, synthesis, or model suggestion as direct user intent.
 
+## Exo-Cortex research directions — navigation supplement (2026-12-03)
+
+`EXOCORTEX-GITHUB-NAV-01 · RESEARCH ROUTING ONLY · NON-CANONICAL`
+
+Use five complementary research perspectives when locating an owning source. These are not mandatory modules, a new ownership hierarchy, or an integrated runtime.
+
+| Perspective | Public source routes | Boundary |
+| --- | --- | --- |
+| Evidence and trust | [Crystal](https://github.com/velantrian/velantrim-exocortex-crystal), [Titan](https://github.com/velantrian/Velantrim-ExoCortex-Titan) | Retrieval and provenance do not by themselves establish truth. |
+| Cognition | [Titan status](https://github.com/velantrian/Velantrim-ExoCortex-Titan/blob/main/docs/PROJECT_STATUS.md), [Graphiti Fractal](https://github.com/velantrian/Graphiti_fractal), [CLOS](https://github.com/velantrian/Velantrim-Cognitive-Life-OS-CLOS-) | Component mechanisms and research blueprints do not establish end-to-end understanding. |
+| Development | [Mentaury Soul research index](https://github.com/velantrian/velantrim-mentaury-soul/blob/main/docs/research/RESEARCH_INDEX.md), [Titan](https://github.com/velantrian/Velantrim-ExoCortex-Titan) | Experience records, adaptation and identity evidence remain distinct. |
+| Continuity | [Continuum](https://github.com/velantrian/Velantrim-Continuum), [Native Kernel](https://github.com/velantrian/velantrim-native-kernel), [Mentaury-Kernel](https://github.com/velantrian/Mentaury-Kernel) | Reconstructed state or a conforming representation does not transfer authority or establish identity continuity. |
+| Creation and discovery | [Titan Concept Emergence](https://github.com/velantrian/Velantrim-ExoCortex-Titan/blob/main/core/concept_emergence.py), [CLOS](https://github.com/velantrian/Velantrim-Cognitive-Life-OS-CLOS-) | Association candidates are not established semantic relations or proof of autonomous discovery. |
+
+For conceptual orientation, authorized workspace readers can reopen the existing Notion Master Index named in this map and follow its dated Exo-Cortex crosswalk. Do not copy private research, private repository metadata, or experiment artifacts to public documentation. Follow the [Knowledge Tree update protocol](https://github.com/velantrian/Velantrim-Knowledge-Tree/blob/main/docs/UPDATE_PROTOCOL.md) to return to owning sources. The public routes above are descriptive only; re-resolve exact revisions and activation/evidence states when needed. This supplement does not modify the older snapshot's claims, machine-readable routes, or application behavior.
+
 ## Project map: where to go and what not to infer
 
 ### Navigation and architectural orientation
