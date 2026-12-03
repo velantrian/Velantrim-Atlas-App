@@ -28,6 +28,10 @@ The [Intent Continuity Mechanism Map v1.1 in Drive](https://docs.google.com/docu
 
 When writing or answering, label statements as **USER-STATED**, **DERIVED ORIENTATION**, **RESEARCH CANDIDATE**, **OWNER DECISION**, or **OBSERVED IMPLEMENTATION** as appropriate. Never present an inference, synthesis, or model suggestion as direct user intent.
 
+### 4. Neutral environment and system efficiency — owner vision (2026-12-03)
+
+**USER-STATED / RESEARCH CANDIDATE / NOT TESTED.** The owner prioritizes a balanced, model-neutral environment over model scale alone. See [detailed hypothesis and proposed comparison](NEUTRAL_ENVIRONMENT_EFFICIENCY.md) and [Notion reliability and autonomy record](https://app.notion.com/p/42bac84d05478178b984c645af96cb98). Potential benefits require measurement of total system cost, quality and safety; no integration, Canon, runtime or experiment authorization follows.
+
 ## Project map: where to go and what not to infer
 
 ### Navigation and architectural orientation
